@@ -1,4 +1,4 @@
-// Genera presentacion/PRESENTACION_01.pptx a partir de los datos del informe y del guion.
+// Genera presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx a partir de los datos del informe y del guion.
 // Uso (desde esta carpeta):  npm install pptxgenjs  y luego  node generar_presentacion.js
 // Variable opcional PPTX_SKILL_DIR: carpeta del skill "pptx" que contiene scripts/apply_theme.js
 // (escribe los colores del tema en el archivo; sin ese paso, PowerPoint usa su paleta por defecto).
@@ -9,7 +9,7 @@ const SKILL = process.env.PPTX_SKILL_DIR || "";
 const applyTheme = SKILL ? require(SKILL + "/scripts/apply_theme.js").applyTheme : null;
 
 const ROOT = path.resolve(__dirname, "..");
-const OUT = ROOT + "/presentacion/PRESENTACION_01.pptx";
+const OUT = ROOT + "/presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx";
 const IMG = ROOT + "/evidencias/A1.5-diagrama-entorno.png";
 
 const THEME = {
@@ -33,7 +33,7 @@ pres.subject = "Seguridad Informática UEA-L-UFPTI-015, Guía de Prácticas #01"
 const C = pres.SchemeColor;
 
 // ---------- Notas del orador: texto a decir de cada lámina, tomado del guion ----------
-const guion = fs.readFileSync(ROOT + "/guion-video/GUION_VIDEO_01.md", "utf8");
+const guion = fs.readFileSync(ROOT + "/guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md", "utf8");
 const textos = [...guion.matchAll(/\*\*Texto a decir\*\* \| «(.*?)» \|/gs)].map((m) => m[1]);
 if (textos.length !== 10) throw new Error("El guion debe tener 10 textos, hay " + textos.length);
 
@@ -371,7 +371,7 @@ function content(n, title) {
 // =============== 11. Fuentes (sin narración) ===============
 {
   const s = content(null, "Fuentes de las láminas");
-  s.addNotes("Lámina de consulta, sin narración. Las referencias completas en APA 7 están en la bibliografía del informe (INFORME_AVANCE_01.md).");
+  s.addNotes("Lámina de consulta, sin narración. Las referencias completas en APA 7 están en la bibliografía del informe (Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md).");
   const refs = [
     ["Datos del caso", "Gobernación de la Provincia de Napo. (2026a). Distributivo de personal: junio 2026. (2026b). Formulario de rendición de cuentas 2025. (2026c). Informe narrativo de rendición de cuentas 2025."],
     ["Amenazas", "European Union Agency for Cybersecurity. (2024). ENISA threat landscape 2024."],

@@ -18,7 +18,7 @@
 |---|---|
 | Enlace | [Ver el video de la entrega](https://ueaeduec-my.sharepoint.com/:v:/r/personal/jg_grefac_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjg_grefac_uea_edu_ec%2FDocuments%2FSI_PRACTICA_1_AVANCE.mp4&share=cQrGysM6rc7BQIGhCD0016XCEgUDi4vTMdayWv8n0cytz_dlPQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) |
 | Duración prevista | 5 min 45 s (10 láminas narradas, de 30 a 35 s cada una) |
-| Guion y diapositivas | [guion-video/GUION_VIDEO_01.md](guion-video/GUION_VIDEO_01.md) y [presentacion/PRESENTACION_01.pptx](presentacion/PRESENTACION_01.pptx) |
+| Guion y diapositivas | [guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md](guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md) y [presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx](presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx) |
 | Permisos | La guía pide que el enlace tenga los permisos de acceso habilitados. Compruébelo abriéndolo en una ventana de incógnito. |
 
 ## Cumplimiento de la rúbrica (10 puntos)
@@ -28,7 +28,7 @@
 | 1 | [Organización, activos y diagrama inicial](#1-organización-activos-y-diagrama-inicial-2-puntos) | 2 | Informe, sección 1; `A1.4`, `A1.5`, `03_diagrama…` y registro de procedencia | ✅ |
 | 2 | [Fundamentos, estándares y controles](#2-fundamentos-estándares-y-controles-1-punto) | 1 | Informe, sección 2; `A2.4`; anexo B | ✅ |
 | 3 | [Matriz y priorización de riesgos](#3-matriz-y-priorización-de-riesgos-3-puntos) | 3 | Informe, sección 3; `A3.3` | ✅ |
-| 4 | [Informe y evidencias](#4-informe-y-evidencias-1-punto) | 1 | [INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) y [evidencias/](evidencias/) | ✅ |
+| 4 | [Informe y evidencias](#4-informe-y-evidencias-1-punto) | 1 | [Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md) y [evidencias/](evidencias/) | ✅ |
 | 5 | [Diapositivas y guion](#5-diapositivas-y-guion-1-punto) | 1 | [presentacion/](presentacion/) y [guion-video/](guion-video/) | ✅ |
 | 6 | [Video](#6-video-1-punto) | 1 | Enlace en la sección *Video de la entrega* | ✅ |
 | 7 | [Repositorio y organización](#7-repositorio-y-organización-1-punto) | 1 | Estructura de carpetas, [herramientas/](herramientas/) y este README | ✅ |
@@ -77,12 +77,12 @@ Actividad 3 de la guía, subpuntos 3.1 a 3.4. Es el criterio de mayor peso.
 
 | Elemento | Dónde está |
 |---|---|
-| Texto del informe en formato UEA (fuente del Word): datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/INFORME_AVANCE_01.md](documento/INFORME_AVANCE_01.md) |
-| **Informe de avance en el formato oficial CPE-UEA (Word)** | [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) |
-| [documento/INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 44 páginas. Es la versión para cargar en la plataforma. |
+| Texto del informe en formato UEA (fuente del Word): datos informativos, introducción (fundamentación teórica, antecedentes y justificación), objetivos, desarrollo, resultados, conclusiones parciales, bibliografía en APA 7 y anexos | [documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md) |
+| **Informe de avance en el formato oficial CPE-UEA (Word)** | [documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx) |
+| [documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf) | Mismo informe en PDF, 44 páginas. Es la versión para cargar en la plataforma. |
 | Evidencias: 3 hojas de cálculo, 3 formatos del diagrama final, 2 del inicial y el registro de procedencia | [evidencias/](evidencias/) |
 | Scripts para regenerar las evidencias y el informe | [herramientas/](herramientas/) |
-| Informe en Word y PDF | ✅ [INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [INFORME_AVANCE_01.pdf](documento/INFORME_AVANCE_01.pdf), en el formato oficial CPE-UEA |
+| Informe en Word y PDF | ✅ [Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx) y [Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf), en el formato oficial CPE-UEA |
 
 - Citas de no más de 5 años y bibliografía en APA 7. Las referencias se verificaron en fuentes públicas el 19 de diciembre de 2026.
 - Con fuentes oficiales se confirmaron la estructura del organigrama (Acuerdo Ministerial Nro. 155), que el EGSI es versión 3.0 basada en ISO/IEC 27001, 27002 y 27005, y su reforma de 2026 (Acuerdo MINTEL-MINTEL-2026-0008). El informe declara tres limitaciones que la información pública no permite resolver: plataformas reales, detalle de las medidas de protección y monto ejecutado en 2025.
@@ -92,8 +92,8 @@ Actividad 3 de la guía, subpuntos 3.1 a 3.4. Es el criterio de mayor peso.
 
 | Elemento | Dónde está |
 |---|---|
-| Guion cronometrado de 5 min 45 s: tiempo de inicio y fin, qué se ve en pantalla y texto a decir, lámina por lámina | [guion-video/GUION_VIDEO_01.md](guion-video/GUION_VIDEO_01.md) |
-| 11 diapositivas: 10 narradas más una de fuentes. El texto a decir de cada una está en sus notas del orador | [presentacion/PRESENTACION_01.pptx](presentacion/PRESENTACION_01.pptx) |
+| Guion cronometrado de 5 min 45 s: tiempo de inicio y fin, qué se ve en pantalla y texto a decir, lámina por lámina | [guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md](guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md) |
+| 11 diapositivas: 10 narradas más una de fuentes. El texto a decir de cada una está en sus notas del orador | [presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx](presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx) |
 
 El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciales por phishing**, nivel 20, Crítico) y su tratamiento (MFA, filtrado de correo y alertas, y concienciación; plazo de 0 a 30 días). R01 y R02 comparten el nivel 20; se eligió R01 por ocupar el primer lugar de la priorización y por su bajo costo y esfuerzo de tratamiento (juicio del analista ⚪).
 
@@ -118,7 +118,7 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 |---|---|
 | [README.md](README.md) | Este documento: estado, rúbrica, índice, etiquetas y lista de verificación. |
 | **documento/** | |
-| [documento/INFORME_AVANCE_01.docx](documento/INFORME_AVANCE_01.docx) y [.pdf](documento/INFORME_AVANCE_01.pdf) | Informe de avance en el formato oficial CPE-UEA. Es el entregable principal; la carpeta contiene solo estos dos archivos. |
+| [documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx) y [.pdf](documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf) | Informe de avance en el formato oficial CPE-UEA. Es el entregable principal; la carpeta contiene solo estos dos archivos. |
 | **evidencias/** | |
 | [evidencias/A1.4-inventario-activos.xlsx](evidencias/A1.4-inventario-activos.xlsx) | Inventario de 25 activos, cobertura por categoría y clasificación CID con fórmulas. |
 | [evidencias/A1.5-diagrama-entorno.drawio](evidencias/A1.5-diagrama-entorno.drawio) | Diagrama del entorno con los controles propuestos, editable en diagrams.net. |
@@ -130,9 +130,9 @@ El video explica el caso, un solo riesgo prioritario (**R01, robo de credenciale
 | [evidencias/A3.3-matriz-riesgos.xlsx](evidencias/A3.3-matriz-riesgos.xlsx) | Matriz de 19 riesgos, mapa de calor, escalas, priorización, hoja de ruta y plan de tratamiento. |
 | [evidencias/05_registro_procedencia_datos.md](evidencias/05_registro_procedencia_datos.md) | Registro de procedencia: 29 datos públicos con su fuente y 27 generados con su razón de plausibilidad. |
 | **guion-video/** | |
-| [guion-video/GUION_VIDEO_01.md](guion-video/GUION_VIDEO_01.md) | Guion cronometrado de 5 min 45 s, lámina por lámina. |
+| [guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md](guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md) | Guion cronometrado de 5 min 45 s, lámina por lámina. |
 | **presentacion/** | |
-| [presentacion/PRESENTACION_01.pptx](presentacion/PRESENTACION_01.pptx) | 11 diapositivas con el texto a decir en las notas del orador. |
+| [presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx](presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx) | 11 diapositivas con el texto a decir en las notas del orador. |
 | **herramientas/** | |
 | [herramientas/README.md](herramientas/README.md) | Cómo regenerar las evidencias, el informe y las diapositivas. |
 | [herramientas/generar_evidencias.py](herramientas/generar_evidencias.py) | Genera y verifica las tres hojas de cálculo. |

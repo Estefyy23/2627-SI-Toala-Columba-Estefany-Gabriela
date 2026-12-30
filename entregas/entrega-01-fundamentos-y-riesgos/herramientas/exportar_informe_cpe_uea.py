@@ -1,8 +1,8 @@
-"""Vuelca documento/INFORME_AVANCE_01.md en la plantilla oficial "Formato Informe CPE-UEA.docx".
+"""Vuelca documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md en la plantilla oficial "Formato Informe CPE-UEA.docx".
 
 Uso (desde la carpeta de la entrega):
   uv run --no-project --python 3.12 --with python-docx python herramientas/exportar_informe_cpe_uea.py \
-      "herramientas/Formato Informe CPE-UEA.docx" documento/INFORME_AVANCE_01.md documento/INFORME_AVANCE_01.docx
+      "herramientas/Formato Informe CPE-UEA.docx" documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx
 
 Qué hace:
 - Completa la portada de la plantilla (carrera, estudiantes, asignatura, fecha, práctica, título).
@@ -33,9 +33,7 @@ ANCHO_CELDA = 13.5   # cm útiles dentro de las celdas de contenido
 ANCHO_ANEXO = 23.8   # cm útiles en las hojas horizontales
 
 ESTUDIANTES = [
-    "GREFA CALAPUCHA JOHNNY GUILLERMO",
-    "GUTIERRES ARROBO MARIA FERNANDA",
-    "GARCÍA TORO MARÍA ÁNGELA",
+    "ESTEFANY GABRIELA TOALA COLUMBA",
 ]
 DOCENTE = "FERNANDEZ SANCHEZ EDWIN GUSTAVO"
 CARRERA = "INGENIERÍA EN TECNOLOGÍA DE INFORMACIÓN"

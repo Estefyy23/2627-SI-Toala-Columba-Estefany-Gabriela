@@ -1,5 +1,5 @@
 # Abre el .docx con Microsoft Word, actualiza la tabla de contenido y los campos, guarda el .docx y exporta el PDF.
-# Uso: powershell -File herramientas\exportar_pdf.ps1 -Docx documento\INFORME_AVANCE_01.docx -Pdf documento\INFORME_AVANCE_01.pdf
+# Uso: powershell -File herramientas\exportar_pdf.ps1 -Docx documento\Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.docx -Pdf documento\Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.pdf
 param(
   [Parameter(Mandatory = $true)][string]$Docx,
   [Parameter(Mandatory = $true)][string]$Pdf

@@ -23,7 +23,7 @@
 | Láminas | 10 narradas, de 30 a 35 segundos cada una, más una lámina 11 de fuentes sin narración |
 | Riesgo explicado | **R01. Robo de credenciales por phishing** (P4 × I5 = 20, nivel Crítico) ⚪ |
 | Tratamiento explicado | Mitigar con M03 (MFA), M07 (filtrado de correo y alertas) y M08 (concienciación antiphishing), plazo de 0 a 30 días |
-| Fuente de cada dato | Informe de avance: [INFORME_AVANCE_01.md](../documento/INFORME_AVANCE_01.md); diapositivas: [PRESENTACION_01.pptx](../presentacion/PRESENTACION_01.pptx) |
+| Fuente de cada dato | Informe de avance: [Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md](../documento/Estefany_Gabriela_Toala_Columba_INFORME_AVANCE_01.md); diapositivas: [Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx](../presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx) |
 
 **Por qué se eligió R01.** Dos riesgos comparten el nivel más alto de la matriz: R01 (phishing) y R02 (ransomware), ambos con 20. Se eligió R01 por tres razones, que son juicio del analista ⚪:
 

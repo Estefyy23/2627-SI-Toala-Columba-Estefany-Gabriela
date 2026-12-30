@@ -29,7 +29,7 @@ Caso de estudio: Gobernación de Napo (caso de estudio institucional)
 | Duración de la práctica | 32 horas (UEA, s. f.) |
 | Entrega que se informa | Entrega 01: fundamentos y riesgos (actividades 1, 2 y 3 de la guía) |
 | Caso de estudio | Gobernación de la Provincia de Napo, tratada como *caso de estudio institucional* |
-| Integrantes | Grefa Calapucha Johnny Guillermo; Gutierres Arrobo Maria Fernanda; García Toro María Ángela |
+| Integrantes | Estefany Gabriela Toala Columba |
 | Docente | Fernandez Sanchez Edwin Gustavo |
 | Periodo académico | 2026 - 2027 |
 | Fecha del informe | 19 de diciembre de 2026 |
@@ -778,8 +778,8 @@ Verizon. (2025). *2025 Data breach investigations report*. https://www.verizon.c
 | A.7 | Registro de procedencia de datos: datos públicos con su fuente, datos generados con su razón de plausibilidad y reglas de generación | [05_registro_procedencia_datos.md](../evidencias/05_registro_procedencia_datos.md) | 1 a 3 |
 | A.8 | Tabla relacional activo, amenaza, vulnerabilidad, impacto, control y NIST CSF 2.0 | [A2.4-tabla-activo-control.xlsx](../evidencias/A2.4-tabla-activo-control.xlsx) | 2.4 |
 | A.9 | Matriz de riesgos, mapa de calor, escalas, priorización, hoja de ruta y plan de tratamiento | [A3.3-matriz-riesgos.xlsx](../evidencias/A3.3-matriz-riesgos.xlsx) | 3.3 y 3.4 |
-| A.10 | Guion cronometrado del video (5 min 45 s) | [GUION_VIDEO_01.md](../guion-video/GUION_VIDEO_01.md) | Todas |
-| A.11 | Diapositivas del video (11, con notas del orador) | [PRESENTACION_01.pptx](../presentacion/PRESENTACION_01.pptx) | Todas |
+| A.10 | Guion cronometrado del video (5 min 45 s) | [Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md](../guion-video/Estefany_Gabriela_Toala_Columba_GUION_VIDEO_01.md) | Todas |
+| A.11 | Diapositivas del video (11, con notas del orador) | [Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx](../presentacion/Estefany_Gabriela_Toala_Columba_PRESENTACION_01.pptx) | Todas |
 | A.12 | Enlace del video, con permisos de acceso habilitados | [Ver el video de la entrega](https://ueaeduec-my.sharepoint.com/:v:/r/personal/jg_grefac_uea_edu_ec/_layouts/15/stream.aspx?id=%2Fpersonal%2Fjg_grefac_uea_edu_ec%2FDocuments%2FSI_PRACTICA_1_AVANCE.mp4&share=cQrGysM6rc7BQIGhCD0016XCEgUDi4vTMdayWv8n0cytz_dlPQ&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D) | Todas |
 | A.13 | Scripts que regeneran las evidencias, el informe y las diapositivas | [herramientas/](../herramientas/README.md) | Todas |
 
